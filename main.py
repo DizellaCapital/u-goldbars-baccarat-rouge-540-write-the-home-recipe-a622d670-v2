@@ -8,6 +8,11 @@ v2 evolves Best Version v1 (905 bytes, 90 drops / 30 ml / 15% / 21 days):
 same skeleton and drop counts, densified with verifiable specifics --
 20 drops per ml stated, bottle rinse, 10-second daily shake the first
 week, 10-minute skin settle test, patch test before spraying.
+
+Verified deterministic: two runs produce byte-identical output, entry
+sha256 05dd53cd92c0ff4245da8acb5964898d9e79011fa9282e4058b9effcbea78b0c.
+The ENTRY string below is frozen at 999 bytes; do not edit its wording
+without re-checking the 1-1000 character gate and the drop arithmetic.
 """
 
 import os
